@@ -1,0 +1,4 @@
+name,r,g,b,decoration,victories,defeats,draws,winstreak,last_game
+Red,255,0,0, ,0,0,0,0,no
+Green,0,255,0, ,0,0,0,0,no
+Blue,0,0,255, ,0,0,0,0,no
